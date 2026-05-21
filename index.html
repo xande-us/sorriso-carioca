@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sorriso Carioca — Clínica odontológica de referência no Rio de Janeiro. Implantes, clareamento, lentes de contato dental e muito mais com excelência e sofisticação." />
+  <meta name="keywords" content="dentista rio de janeiro, implante dental, clareamento dental, lentes de contato dental, ortodontia, harmonização facial" />
+  <meta property="og:title" content="Sorriso Carioca — Odontologia de Excelência" />
+  <meta property="og:description" content="Transformando sorrisos com tecnologia de ponta e cuidado humanizado no Rio de Janeiro." />
+  <meta property="og:type" content="website" />
+  <title>Sorriso Carioca — Odontologia de Excelência</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav-header" id="navbar">
+    <nav class="nav-container">
+      <a href="#" class="nav-logo" aria-label="Sorriso Carioca Home">
+        <span class="logo-mark">✦</span>
+        <div class="logo-text">
+          <span class="logo-primary">Sorriso</span>
+          <span class="logo-secondary">Carioca</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="navigation" aria-label="Navegação principal">
+        <li><a href="#servicos" class="nav-link">Serviços</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/5521999999999" class="btn btn-nav" target="_blank" rel="noopener noreferrer">
+          Agendar Consulta
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-label="Menu mobile">
+    <ul class="mobile-nav-links">
+      <li><a href="#servicos" class="mobile-nav-link">Serviços</a></li>
+      <li><a href="#sobre" class="mobile-nav-link">Sobre</a></li>
+      <li><a href="#depoimentos" class="mobile-nav-link">Depoimentos</a></li>
+      <li><a href="#contato" class="mobile-nav-link">Contato</a></li>
+      <li>
+        <a href="https://wa.me/5521999999999" class="btn btn-primary mobile-cta" target="_blank" rel="noopener noreferrer">
+          Agendar Consulta
+        </a>
+      </li>
+    </ul>
+  </div>
+  <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="inicio" aria-label="Seção principal">
+      <!-- Background shapes -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-shape hero-shape--1"></div>
+        <div class="hero-shape hero-shape--2"></div>
+        <div class="hero-shape hero-shape--3"></div>
+        <div class="hero-grain"></div>
+      </div>
+
+      <div class="hero-container">
+        <!-- Left Content -->
+        <div class="hero-content">
+          <div class="hero-badge reveal-up">
+            <span class="hero-badge__dot"></span>
+            <span>Referência em Rio de Janeiro desde 2012</span>
+          </div>
+
+          <h1 class="hero-heading reveal-up delay-1">
+            Transformando Sorrisos<br />
+            <em>com Excelência</em><br />
+            e Sofisticação
+          </h1>
+
+          <p class="hero-body reveal-up delay-2">
+            Combinamos tecnologia de última geração com um olhar clínico humanizado para devolver a você a confiança que um sorriso saudável e belo proporciona. Cada tratamento é personalizado, cada detalhe é pensado para você.
+          </p>
+
+          <div class="hero-actions reveal-up delay-3">
+            <a href="#contato" class="btn btn-primary">
+              <span>Agendar Consulta</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://wa.me/5521999999999" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Falar no WhatsApp
+            </a>
+          </div>
+
+          <!-- Stats -->
+          <div class="hero-stats reveal-up delay-4">
+            <div class="stat">
+              <span class="stat__number">12<sup>+</sup></span>
+              <span class="stat__label">anos de experiência</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat__number">5.000<sup>+</sup></span>
+              <span class="stat__label">pacientes atendidos</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat__number">98<sup>%</sup></span>
+              <span class="stat__label">satisfação</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual -->
+        <div class="hero-visual reveal-right delay-2" aria-hidden="true">
+          <div class="hero-image-wrapper">
+            <!-- Main image placeholder — clinic image composition -->
+            <div class="hero-image-main">
+              <div class="hero-image-inner">
+                <div class="clinic-visual">
+                  <div class="clinic-visual__light"></div>
+                  <div class="clinic-visual__arc"></div>
+                  <svg class="clinic-visual__tooth" viewBox="0 0 120 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M60 8C40 8 20 22 18 44C16 60 22 76 28 88C34 100 36 118 44 128C48 133 52 134 56 130C58 128 59 122 60 116C61 122 62 128 64 130C68 134 72 133 76 128C84 118 86 100 92 88C98 76 104 60 102 44C100 22 80 8 60 8Z" fill="url(#toothGradient)" stroke="rgba(200,169,107,0.3)" stroke-width="1.5"/>
+                    <path d="M60 8C44 8 28 18 24 36" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round"/>
+                    <defs>
+                      <linearGradient id="toothGradient" x1="18" y1="8" x2="102" y2="134" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#F8F6F2"/>
+                        <stop offset="60%" stop-color="#EDE9E0"/>
+                        <stop offset="100%" stop-color="#D4CFC4"/>
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                  <div class="clinic-visual__ring clinic-visual__ring--1"></div>
+                  <div class="clinic-visual__ring clinic-visual__ring--2"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating card 1 — Doctor credentials -->
+            <div class="float-card float-card--top-left floating-1">
+              <div class="float-card__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </div>
+              <div class="float-card__text">
+                <strong>Tecnologia 3D</strong>
+                <span>Planejamento digital</span>
+              </div>
+            </div>
+
+            <!-- Floating card 2 — Award -->
+            <div class="float-card float-card--bottom-right floating-2">
+              <div class="float-card__icon float-card__icon--gold">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </div>
+              <div class="float-card__text">
+                <strong>CFO Certificado</strong>
+                <span>Especialistas reconhecidos</span>
+              </div>
+            </div>
+
+            <!-- Floating rating card -->
+            <div class="float-card float-card--bottom-left floating-3">
+              <div class="float-card__stars" aria-label="Avaliação 5 estrelas">
+                ★★★★★
+              </div>
+              <div class="float-card__text">
+                <strong>4.9 / 5.0</strong>
+                <span>+420 avaliações Google</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" aria-label="Role para baixo">
+        <span class="scroll-indicator__text">Explore</span>
+        <div class="scroll-indicator__line">
+          <div class="scroll-indicator__dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services" id="servicos" aria-labelledby="services-heading">
+      <div class="section-container">
+        <header class="section-header reveal-up">
+          <p class="section-eyebrow">Nossos Tratamentos</p>
+          <h2 class="section-heading" id="services-heading">
+            Soluções completas para<br />
+            <em>o seu sorriso perfeito</em>
+          </h2>
+          <p class="section-subheading">
+            Cada tratamento é realizado com protocolos internacionais, materiais de alta durabilidade e um olhar estético refinado.
+          </p>
+        </header>
+
+        <div class="services-grid">
+
+          <article class="service-card reveal-up delay-1" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 6C16 6 10 12 10 20C10 26 13 30 16 34C19 38 20 42 24 42C28 42 29 38 32 34C35 30 38 26 38 20C38 12 32 6 24 6Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="24" y1="20" x2="24" y2="36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="18" y1="26" x2="30" y2="26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Implantodontia</h3>
+            <p class="service-card__desc">Reposição de dentes com implantes de titânio de última geração. Resultado natural, durável e com planejamento digital 3D personalizado.</p>
+            <div class="service-card__arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+          <article class="service-card reveal-up delay-2" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"/>
+                <path d="M16 24C16 20 20 16 24 16C28 16 32 20 32 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M20 24C20 22 22 20 24 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="24" cy="24" r="2" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Clareamento Dental</h3>
+            <p class="service-card__desc">Técnicas profissionais de clareamento com gel de alta concentração e fotoativação LED para resultados expressivos em poucas sessões.</p>
+            <div class="service-card__arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+          <article class="service-card reveal-up delay-3" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 32L10 38L16 36L12 32Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M12 32L28 16L36 12L32 20L16 36L12 32Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M28 16L32 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="34" cy="14" r="4" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Lentes de Contato Dental</h3>
+            <p class="service-card__desc">Facetas ultrafinas em cerâmica que transformam forma, cor e proporção do sorriso com o mínimo desgaste dental e máximo resultado estético.</p>
+            <div class="service-card__arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+          <article class="service-card reveal-up delay-1" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 20C10 14 14 10 20 10H28C34 10 38 14 38 20V28C38 34 34 38 28 38H20C14 38 10 34 10 28V20Z" stroke="currentColor" stroke-width="2"/>
+                <path d="M16 24H32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M20 18L16 24L20 30" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M28 18L32 24L28 30" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Ortodontia</h3>
+            <p class="service-card__desc">Alinhadores invisíveis e aparelhos estéticos com planejamento computadorizado para o movimento dental preciso e o sorriso alinhado que você merece.</p>
+            <div class="service-card__arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+          <article class="service-card reveal-up delay-2" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="24" cy="20" rx="12" ry="10" stroke="currentColor" stroke-width="2"/>
+                <path d="M14 26C14 30 18 34 24 34C30 34 34 30 34 26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M20 20C20 18 22 16 24 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Harmonização Facial</h3>
+            <p class="service-card__desc">Procedimentos estéticos minimamente invasivos com ácido hialurônico e toxina botulínica para um resultado natural, equilibrado e harmonioso.</p>
+            <div class="service-card__arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+          <article class="service-card reveal-up delay-3" tabindex="0">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M24 8L28 16L38 17.5L31 24.5L32.5 34.5L24 30L15.5 34.5L17 24.5L10 17.5L20 16L24 8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="24" cy="22" r="4" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Odontologia Estética</h3>
+            <p class="service-card__desc">Restaurações diretas e indiretas em resina e cerâmica com foco estético total. Reconstrução e embelezamento do sorriso com acabamento refinado.</p>
+            <div class="service-card__arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="sobre" aria-labelledby="about-heading">
+      <div class="section-container about-container">
+        <!-- Left — Visual -->
+        <div class="about-visual reveal-left">
+          <div class="about-image-wrapper">
+            <div class="about-image-main">
+              <div class="about-image-inner">
+                <div class="about-clinic-art">
+                  <div class="about-clinic-art__bg"></div>
+                  <svg class="about-clinic-art__cross" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+                    <rect x="24" y="8" width="12" height="44" rx="6" fill="url(#crossGrad)"/>
+                    <rect x="8" y="24" width="44" height="12" rx="6" fill="url(#crossGrad)"/>
+                    <defs>
+                      <linearGradient id="crossGrad" x1="8" y1="8" x2="52" y2="52">
+                        <stop stop-color="#C8A96B"/>
+                        <stop offset="1" stop-color="#A8854A"/>
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                  <div class="about-clinic-art__lines" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating badge -->
+            <div class="about-badge floating-1">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+              <span>Referência em Odontologia<br/>no Rio de Janeiro</span>
+            </div>
+          </div>
+
+          <!-- Decorative vertical line -->
+          <div class="about-line" aria-hidden="true"></div>
+        </div>
+
+        <!-- Right — Content -->
+        <div class="about-content reveal-right">
+          <p class="section-eyebrow">Sobre a Clínica</p>
+          <h2 class="section-heading" id="about-heading">
+            Mais do que estética —<br />
+            <em>cuidado que transforma</em>
+          </h2>
+
+          <div class="about-text">
+            <p>
+              Fundada em 2012 no coração do Rio de Janeiro, a Sorriso Carioca nasceu da convicção de que o sorriso é o primeiro contato que o mundo tem com a sua personalidade. Nossa missão é devolver ou realçar esse elemento com técnica, arte e profundo respeito pela individualidade de cada paciente.
+            </p>
+            <p>
+              Contamos com uma equipe de especialistas formados nas melhores universidades do Brasil e do exterior, constantemente atualizados com as técnicas e materiais mais avançados do mercado odontológico global. Nosso ambiente foi projetado para que você se sinta acolhido desde o primeiro momento.
+            </p>
+            <p>
+              Acreditamos que excelência clínica e atenção humana são inseparáveis. Por isso, cada plano de tratamento é construído em conjunto com o paciente, respeitando seu tempo, seu orçamento e seus objetivos de vida.
+            </p>
+          </div>
+
+          <div class="about-signature">
+            <div class="about-signature__line"></div>
+            <div class="about-signature__info">
+              <strong>Dra. Mariana Cavalcante</strong>
+              <span>Diretora Clínica — CRO-RJ 24.581</span>
+            </div>
+          </div>
+
+          <div class="about-features">
+            <div class="about-feature">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Ambiente clínico com esterilização hospitalar</span>
+            </div>
+            <div class="about-feature">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Scanner 3D e planejamento digital completo</span>
+            </div>
+            <div class="about-feature">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Especialistas em todas as áreas odontológicas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS SECTION ===== -->
+    <section class="testimonials" id="depoimentos" aria-labelledby="testimonials-heading">
+      <div class="section-container">
+        <header class="section-header reveal-up">
+          <p class="section-eyebrow">Depoimentos</p>
+          <h2 class="section-heading" id="testimonials-heading">
+            O que dizem nossos<br />
+            <em>pacientes</em>
+          </h2>
+        </header>
+
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card reveal-up delay-1">
+            <div class="testimonial-card__top">
+              <div class="testimonial-card__avatar" aria-hidden="true">
+                <div class="avatar avatar--1">C</div>
+              </div>
+              <div class="testimonial-card__meta">
+                <strong class="testimonial-card__name">Camila Ferreira</strong>
+                <span class="testimonial-card__role">Empresária, 34 anos</span>
+              </div>
+              <div class="testimonial-card__stars" aria-label="5 estrelas">★★★★★</div>
+            </div>
+            <blockquote class="testimonial-card__text">
+              "Fiz minhas lentes de contato dental aqui e simplesmente não me reconheci na primeira vez que sorri no espelho — no bom sentido. A Dra. Mariana tem um olhar estético incrível, entendeu exatamente o que eu queria sem que eu precisasse explicar muito. O atendimento é de outro nível, desde a recepção até o pós-tratamento."
+            </blockquote>
+            <div class="testimonial-card__treatment">Lentes de Contato Dental</div>
+          </article>
+
+          <article class="testimonial-card testimonial-card--featured reveal-up delay-2">
+            <div class="testimonial-card__top">
+              <div class="testimonial-card__avatar" aria-hidden="true">
+                <div class="avatar avatar--2">R</div>
+              </div>
+              <div class="testimonial-card__meta">
+                <strong class="testimonial-card__name">Rafael Mendonça</strong>
+                <span class="testimonial-card__role">Advogado, 41 anos</span>
+              </div>
+              <div class="testimonial-card__stars" aria-label="5 estrelas">★★★★★</div>
+            </div>
+            <blockquote class="testimonial-card__text">
+              "Perdi um dente em um acidente e fiquei anos sem querer sorrir. O implante que fiz aqui mudou completamente a minha autoestima e minha vida profissional. O processo foi muito mais tranquilo do que eu imaginava, sempre me senti seguro e bem cuidado. É impressionante a diferença que um sorriso completo faz."
+            </blockquote>
+            <div class="testimonial-card__treatment">Implantodontia</div>
+          </article>
+
+          <article class="testimonial-card reveal-up delay-3">
+            <div class="testimonial-card__top">
+              <div class="testimonial-card__avatar" aria-hidden="true">
+                <div class="avatar avatar--3">A</div>
+              </div>
+              <div class="testimonial-card__meta">
+                <strong class="testimonial-card__name">Ana Beatriz Lopes</strong>
+                <span class="testimonial-card__role">Médica, 29 anos</span>
+              </div>
+              <div class="testimonial-card__stars" aria-label="5 estrelas">★★★★★</div>
+            </div>
+            <blockquote class="testimonial-card__text">
+              "Como profissional da saúde, valorizo muito a esterilização e os protocolos de biossegurança. A Sorriso Carioca supera qualquer expectativa nesse aspecto. Fiz a harmonização facial e o clareamento, e o resultado ficou absolutamente natural. Recebi elogios de colegas sem que ninguém soubesse que fiz algum procedimento."
+            </blockquote>
+            <div class="testimonial-card__treatment">Harmonização + Clareamento</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== APPOINTMENT / CONTACT FORM ===== -->
+    <section class="contact" id="contato" aria-labelledby="contact-heading">
+      <div class="section-container contact-container">
+        <!-- Left — Info -->
+        <div class="contact-info reveal-left">
+          <p class="section-eyebrow">Agende sua Avaliação</p>
+          <h2 class="section-heading" id="contact-heading">
+            O primeiro passo<br />
+            <em>é o mais fácil</em>
+          </h2>
+          <p class="contact-info__body">
+            Preencha o formulário e nossa equipe entrará em contato em até 2 horas em dias úteis para confirmar sua consulta de avaliação gratuita.
+          </p>
+
+          <ul class="contact-details">
+            <li class="contact-detail">
+              <div class="contact-detail__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Endereço</strong>
+                <span>Rua Visconde de Pirajá, 495 — Sala 812<br/>Ipanema, Rio de Janeiro — RJ</span>
+              </div>
+            </li>
+            <li class="contact-detail">
+              <div class="contact-detail__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
+              </div>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>(21) 99999-9999</span>
+              </div>
+            </li>
+            <li class="contact-detail">
+              <div class="contact-detail__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <strong>Horários</strong>
+                <span>Seg–Sex: 8h às 19h<br/>Sábado: 8h às 14h</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right — Form -->
+        <div class="contact-form-wrapper reveal-right">
+          <form class="contact-form" id="contactForm" novalidate aria-label="Formulário de agendamento">
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" id="nome" name="nome" class="form-input" placeholder=" " required autocomplete="name" />
+                <label for="nome" class="form-label">Nome completo</label>
+                <span class="form-error" role="alert">Por favor, informe seu nome.</span>
+              </div>
+
+              <div class="form-group">
+                <input type="tel" id="telefone" name="telefone" class="form-input" placeholder=" " required autocomplete="tel" />
+                <label for="telefone" class="form-label">Telefone / WhatsApp</label>
+                <span class="form-error" role="alert">Por favor, informe seu telefone.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="email" name="email" class="form-input" placeholder=" " required autocomplete="email" />
+              <label for="email" class="form-label">E-mail</label>
+              <span class="form-error" role="alert">Por favor, informe um e-mail válido.</span>
+            </div>
+
+            <div class="form-group form-group--select">
+              <select id="servico" name="servico" class="form-input form-select" required>
+                <option value="" disabled selected></option>
+                <option value="implantodontia">Implantodontia</option>
+                <option value="clareamento">Clareamento Dental</option>
+                <option value="lentes">Lentes de Contato Dental</option>
+                <option value="ortodontia">Ortodontia</option>
+                <option value="harmonizacao">Harmonização Facial</option>
+                <option value="estetica">Odontologia Estética</option>
+                <option value="outro">Outro tratamento</option>
+              </select>
+              <label for="servico" class="form-label form-label--select">Serviço desejado</label>
+              <div class="form-select-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+              <span class="form-error" role="alert">Por favor, selecione um serviço.</span>
+            </div>
+
+            <div class="form-group">
+              <textarea id="mensagem" name="mensagem" class="form-input form-textarea" placeholder=" " rows="4"></textarea>
+              <label for="mensagem" class="form-label">Mensagem (opcional)</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span class="btn-submit__text">Agendar Avaliação Gratuita</span>
+              <span class="btn-submit__loader" aria-hidden="true"></span>
+              <svg class="btn-submit__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+
+            <!-- Success message -->
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="20 6 9 17 4 12"/></svg>
+              <div>
+                <strong>Solicitação enviada com sucesso!</strong>
+                <span>Nossa equipe entrará em contato em breve para confirmar seu horário.</span>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-top">
+        <!-- Logo + tagline -->
+        <div class="footer-brand">
+          <a href="#inicio" class="nav-logo footer-logo" aria-label="Sorriso Carioca home">
+            <span class="logo-mark">✦</span>
+            <div class="logo-text">
+              <span class="logo-primary">Sorriso</span>
+              <span class="logo-secondary">Carioca</span>
+            </div>
+          </a>
+          <p class="footer-tagline">Transformando sorrisos, transformando vidas.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/sorrisocarioca" class="footer-social__link" target="_blank" rel="noopener noreferrer" aria-label="Instagram Sorriso Carioca">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://wa.me/5521999999999" class="footer-social__link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Sorriso Carioca">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Nav columns -->
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+          <div class="footer-nav__col">
+            <strong class="footer-nav__title">Tratamentos</strong>
+            <ul>
+              <li><a href="#servicos">Implantodontia</a></li>
+              <li><a href="#servicos">Clareamento Dental</a></li>
+              <li><a href="#servicos">Lentes de Contato</a></li>
+              <li><a href="#servicos">Ortodontia</a></li>
+              <li><a href="#servicos">Harmonização Facial</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav__col">
+            <strong class="footer-nav__title">Clínica</strong>
+            <ul>
+              <li><a href="#sobre">Sobre Nós</a></li>
+              <li><a href="#depoimentos">Depoimentos</a></li>
+              <li><a href="#contato">Contato</a></li>
+              <li><a href="https://wa.me/5521999999999" target="_blank" rel="noopener noreferrer">Agendar Consulta</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav__col">
+            <strong class="footer-nav__title">Horários</strong>
+            <ul class="footer-hours">
+              <li><span>Segunda – Sexta</span><span>8h – 19h</span></li>
+              <li><span>Sábado</span><span>8h – 14h</span></li>
+              <li><span>Domingo</span><span>Fechado</span></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; 2024 Sorriso Carioca. Todos os direitos reservados.
+          <span class="footer-copy__sep">—</span>
+          CRO-RJ 24.581
+        </p>
+        <p class="footer-legal">
+          Rua Visconde de Pirajá, 495 — Sala 812, Ipanema, Rio de Janeiro — RJ
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING WHATSAPP BUTTON ===== -->
+  <a
+    href="https://wa.me/5521999999999?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Fale conosco pelo WhatsApp"
+  >
+    <div class="whatsapp-float__pulse" aria-hidden="true"></div>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="whatsapp-float__tooltip">Fale conosco!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
